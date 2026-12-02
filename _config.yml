@@ -1,0 +1,6 @@
+# GitHub Pages settings. The site's home page is README.md; the trainer is at /trainer/.
+title: Data Structures & Algorithms Study Kit
+description: Free study guides and an interactive Python trainer for DSA301 (Data Structures and Algorithms).
+exclude:
+  - scripts/
+  - guides/src/
